@@ -1,4 +1,5 @@
-# 📱 To-do List App (React Native + Expo)
+# Tot List
+Projeto desenvolvido por Victor Dolinski. (React Native + Expo)
 
 Aplicativo de lista de tarefas desenvolvido em **React Native com Expo**, com suporte a **persistência local utilizando AsyncStorage**.
 
